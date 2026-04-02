@@ -1,0 +1,15 @@
+{
+  "name": "backend",
+  "version": "1.0.0",
+  "description": "Backend IoT MQTT MongoDB",
+  "main": "myserver.js",
+  "scripts": {
+    "start": "node myserver.js"
+  },
+  "dependencies": {
+    "express": "^4.18.2",
+    "mqtt": "^5.0.0",
+    "mongoose": "^8.0.0",
+    "cors": "^2.8.5"
+  }
+}
